@@ -1,26 +1,26 @@
-- 📲 Designer e Desenvolvedor Fullstack, Atualmente trabalhando em projetos pessoais, aberto a trabalhos.
-- 💻 Estudando TypeScript, Node, React-Native e UI/UX.
-- 📫 Email para contato: contato.d4vidmenezes@gmail.com
+# Olá, eu sou Deivide Menezes 👋
 
-<div align="center">
-  <a href="https://github.com/callmetwod">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=callmetwod&show_icons=true&theme=tokyonight&include_all_commits=false&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=callmetwod&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
-  
- <div style="display: inline_block"><br>
-  <img align="center" alt="2d-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="2d-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="2d-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="2d-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-   <img align="center" alt="2d-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-   <img align="center" alt="2d-Node" height="30" width="40"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-   <img align="center" alt="2d-MySql" height="30" width="40"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-   <img align="center" alt="2d-Express" height="30" width="40"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" />
-   <img align="center" alt="2d-Sequelize" height="30" width="40"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg" />
-  
-## 
+**Desenvolvedor Full Stack | Automação e Agentes de IA**
+
+Construo aplicações web completas e automações com IA que ficam em produção: do banco e da API ao deploy. Penso em segurança, desempenho e experiência de uso desde o começo.
+
+📍 São Paulo, SP · 💼 Aberto a vagas presenciais, híbridas e remotas · 📫 d4vidmenezes@gmail.com
+
+## O que eu faço
+
+- Aplicações full stack com React, TypeScript, Node e Supabase/PostgreSQL
+- Agentes de IA integrados a CRM, WhatsApp e n8n, com dashboards
+- Pipelines automatizados de dados, áudio e vídeo com IA
+- Infraestrutura com Linux e Docker. Entendo de hardware, então dimensiono a solução para o servidor real
+
+## Em que estou trabalhando
+
+Estou publicando versões públicas e documentadas dos meus projetos principais: um app de gestão em produção, um painel multi-cliente de Google Ads, uma fábrica de vídeos para redes sociais e a arquitetura de um agente de prospecção com IA.
+
+## Stack
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-111?logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-111?logo=typescript) ![React](https://img.shields.io/badge/-React-111?logo=react) ![Node](https://img.shields.io/badge/-Node.js-111?logo=nodedotjs) ![Python](https://img.shields.io/badge/-Python-111?logo=python) ![Supabase](https://img.shields.io/badge/-Supabase-111?logo=supabase) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-111?logo=postgresql) ![Docker](https://img.shields.io/badge/-Docker-111?logo=docker) ![Linux](https://img.shields.io/badge/-Linux-111?logo=linux)
+
+## Contato
+
+📫 [d4vidmenezes@gmail.com](mailto:d4vidmenezes@gmail.com)
