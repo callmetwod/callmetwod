@@ -1,26 +1,27 @@
-# Olá, eu sou Deivide Menezes 👋
+# Deivide Menezes
 
-**Desenvolvedor Full Stack | Automação e Agentes de IA**
+Desenvolvedor full stack, com foco em automação e agentes de IA. Moro em São Paulo (zona sul) e aceito vaga presencial, híbrida ou remota.
 
-Construo aplicações web completas e automações com IA que ficam em produção: do banco e da API ao deploy. Penso em segurança, desempenho e experiência de uso desde o começo.
+Trabalho com React, TypeScript, Python e PostgreSQL (Supabase). Nos últimos dois anos montei agentes de IA para prospecção e atendimento, ligados a CRM, WhatsApp e n8n, e levei um app próprio até a produção.
 
-📍 São Paulo, SP · 💼 Aberto a vagas presenciais, híbridas e remotas · 📫 d4vidmenezes@gmail.com
+## Projeto principal
 
-## O que eu faço
+**App de compra e venda de usados.** Meu próprio negócio precisava controlar estoque, custo de peças, caixa e vendas parceladas, então escrevi o sistema. É um PWA em React e Supabase, no ar desde novembro de 2026, com 11 usuários cadastrados.
 
-- Aplicações full stack com React, TypeScript, Node e Supabase/PostgreSQL
-- Agentes de IA integrados a CRM, WhatsApp e n8n, com dashboards
-- Pipelines automatizados de dados, áudio e vídeo com IA
-- Infraestrutura com Linux e Docker. Entendo de hardware, então dimensiono a solução para o servidor real
+- Segurança por linha (RLS) nas 21 tabelas do banco e login com suporte a 2FA
+- Fotos em bucket privado e funções de servidor que validam a assinatura de cada chamada
+- Testes automatizados rodando em CI contra um Postgres real
+- Assistente de IA que só propõe ações; quem confirma é o dono
 
-## Em que estou trabalhando
+O código está em repositório privado. Estou preparando uma versão pública, com histórico limpo e sem dados do negócio.
 
-Estou publicando versões públicas e documentadas dos meus projetos principais: um app de gestão em produção, um painel multi-cliente de Google Ads, uma fábrica de vídeos para redes sociais e a arquitetura de um agente de prospecção com IA.
+## Outros trabalhos
 
-## Stack
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-111?logo=javascript) ![TypeScript](https://img.shields.io/badge/-TypeScript-111?logo=typescript) ![React](https://img.shields.io/badge/-React-111?logo=react) ![Node](https://img.shields.io/badge/-Node.js-111?logo=nodedotjs) ![Python](https://img.shields.io/badge/-Python-111?logo=python) ![Supabase](https://img.shields.io/badge/-Supabase-111?logo=supabase) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-111?logo=postgresql) ![Docker](https://img.shields.io/badge/-Docker-111?logo=docker) ![Linux](https://img.shields.io/badge/-Linux-111?logo=linux)
+- Agentes de prospecção na ZPTS Projetos: o envio subiu de 100 para mais de 300 abordagens por dia
+- Agentes com base de conhecimento própria (RAG), integrados a CRM e WhatsApp
+- Pipelines de vídeo e áudio com IA, incluindo a dublagem de um jogo
+- Conserto de notebooks, consoles e celulares, inclusive em placa
 
 ## Contato
 
-📫 [d4vidmenezes@gmail.com](mailto:d4vidmenezes@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/deividemenezes/) · [d4vidmenezes@gmail.com](mailto:d4vidmenezes@gmail.com)
